@@ -5,7 +5,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/<your-username>/python-hello-jenkins.git'
+                    url: 'https://github.com/venukumarkolli-dev/test-app.git'
             }
         }
 
